@@ -1,0 +1,109 @@
+.domain-list {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.domain-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.domain-list-header h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-style: italic;
+}
+
+.domains-table {
+  overflow-x: auto;
+}
+
+.domains-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.domains-table th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #e0e0e0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+}
+
+.domains-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  color: #333;
+}
+
+.domain-name {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.domain-description {
+  color: #666;
+  max-width: 300px;
+}
+
+.domain-position {
+  font-family: 'Courier New', monospace;
+  color: #666;
+  font-size: 13px;
+}
+
+.domain-quadrant {
+  text-align: center;
+}
+
+.quadrant-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+  border: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.domain-actions {
+  text-align: center;
+}
+
+.action-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+  transition: transform 0.2s;
+}
+
+.action-btn:hover {
+  transform: scale(1.2);
+}
+
+.edit-btn:hover {
+  filter: brightness(1.2);
+}
+
+.delete-btn:hover {
+  filter: hue-rotate(20deg);
+}
+

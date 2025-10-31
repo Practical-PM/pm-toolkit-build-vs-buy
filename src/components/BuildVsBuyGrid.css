@@ -1,0 +1,29 @@
+.build-vs-buy-grid {
+  /* Grid is now wrapped in grid-section in App.jsx */
+}
+
+.grid-svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.domain-group {
+  transition: opacity 0.2s;
+}
+
+.domain-group:hover {
+  opacity: 1;
+}
+
+.domain-group.dragging {
+  opacity: 0.7;
+}
+
+.domain-group circle {
+  transition: r 0.2s;
+}
+
+.domain-group:hover circle {
+  r: 10;
+}
+
