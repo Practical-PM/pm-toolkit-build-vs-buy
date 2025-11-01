@@ -96,6 +96,10 @@ function App() {
   return (
     <div className="app">
       <header className="app-header">
+        <nav className="nav-bar">
+          <a href="/" className="logo">The PM Toolkit</a>
+          <a href="/" className="back-link">← Back to Home</a>
+        </nav>
         <div className="header-content">
           <div className="header-left">
             <h1>Build vs Buy Decision Framework</h1>
@@ -155,7 +159,7 @@ function App() {
 
       <footer className="app-footer">
         <p>
-          Part of <strong>Toolkit.PM</strong> - A collection of practical product management tools
+          Part of <strong>The PM Toolkit</strong> - A collection of practical product management tools
         </p>
         <p className="footer-links">
           <a href="../../index.html">← Back to Toolkit</a>
