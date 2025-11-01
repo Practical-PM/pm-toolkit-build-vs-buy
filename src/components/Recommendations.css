@@ -82,7 +82,7 @@
 
 .domains-list li:before {
   content: '• ';
-  color: #667eea;
+  color: #ff8c42;
   font-weight: bold;
   margin-right: 8px;
 }

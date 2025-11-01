@@ -170,7 +170,7 @@ const BuildVsBuyGrid = ({ domains, onUpdateDomain, onSelectDomain }) => {
       .attr('r', 8)
       .attr('fill', d => {
         const quad = getQuadrant(d.x, d.y);
-        return quad ? quad.color.replace('0.3', '1') : '#667eea';
+        return quad ? quad.color.replace('0.3', '1') : '#ff8c42';
       })
       .attr('stroke', '#333')
       .attr('stroke-width', 2);
